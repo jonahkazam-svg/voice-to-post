@@ -1,0 +1,14 @@
+{
+  "name": "voice-to-post",
+  "owner": {
+    "name": "Jonah"
+  },
+  "plugins": [
+    {
+      "name": "voice-to-post",
+      "source": "./",
+      "description": "Convert rough voice memo transcripts into polished LinkedIn posts in Rob's voice",
+      "version": "1.0.0"
+    }
+  ]
+}

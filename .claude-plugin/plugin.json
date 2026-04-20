@@ -1,0 +1,10 @@
+{
+  "name": "voice-to-post",
+  "version": "1.0.0",
+  "description": "Convert rough voice memo transcripts into polished LinkedIn posts in Rob's voice",
+  "author": {
+    "name": "Jonah"
+  },
+  "keywords": ["linkedin", "writing", "voice", "content"],
+  "license": "MIT"
+}
